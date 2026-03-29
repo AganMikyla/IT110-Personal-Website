@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Fira Sans';
+  /* This path goes up one level to find your fonts folder */
+  src: url('../fonts/FiraSans-Bold.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@theme {
+  /* This defines the 'font-fira' class for your HTML */
+  --font-fira: "Fira Sans", sans-serif;
+}

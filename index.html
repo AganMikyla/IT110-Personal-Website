@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikyla Agan - Personal Portfolio</title>
+
+    <!-- Links compiled Tailwind CSS file -->
+    <link href="./dist/output.css" rel="stylesheet">
+    <!-- Links Font Awesome  for icons -->
+    <link rel="stylesheet" href="./fontawesome/css/all.min.css">
+
+</head>
+<body class="font-fira antialiased text-gray-800 bg-white"></body>
+
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+        <a href="#" class="text-xl font-bold text-gray-900">
+            <i class="fas fa-user-graduate text-red-600 mr-2"></i> Mikyla Agan
+        </a>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#home" class="hover:text-red-600 transition">Home</a>
+            <a href="#about" class="hover:text-red-600 transition">About</a>
+            <a href="#blog" class="hover:text-red-600 transition">Projects</a>
+            <a href="#certificates" class="hover:text-red-600 transition">Certificates</a>
+            <a href="#contact" class="hover:text-red-600 transition">Contact</a>
+        </div>
+    </div>
+</nav>
+                    <!-- ====== HERO SECTION ========= -->
+         <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+
+<video autoplay loop muted playsinline class="absolute inset-0 z-0 w-full h-full object-cover">
+<source src="./videos/smoke.mp4" type="video/mp4">
+</video>
+
+<div class="absolute inset-0 bg-black/40 z-10"></div>
+
+<div class="relative z-20 text-center px-4">
+<img src="img/piccc.jpg" class="w-54 h-56 rounded-full mx-auto mb-6 border-4 border-white shadow-xl">
+<h1 class="text-5xl font-extrabold text-white mb-4">Hi, I'm Mikyla Nova!</h1>
+<p class="text-xl text-gray-200 mb-8">Student | Blogger | Aspiring Developer</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+    <!-- Blog button -->
+<a href="#blog" class="px-8 py-3 bg-red-600 text-white rounded-full font-semibold">My Projects</a>
+<a href="#contact" class="px-8 py-3 border-2 border-white text-white rounded-full font-semibold">Contact Me</a>
+</div><!-- Contact button -->
+</div>
+
+</section>
+                     <!-- ========= ABOUT SECTION ========== -->
+                      
+<section id="about" class="relative py-24 px-4 overflow-hidden">
+    
+    <video autoplay loop muted playsinline class="absolute inset-0 z-0 w-full h-full object-cover">
+        <source src="./videos/smoke.mp4" type="video/mp4">
+    </video>
+
+
+<div class="absolute inset-0 bg-white/40 z-10"></div>
+    <div class="relative z-20 max-w-6xl mx-auto">
+
+<div class="mb-16 flex flex-col items-center text-center">
+    <h2 class="text-3xl font-bold text-black mb-2">About Me</h2>
+ 
+    <div class="w-32 h-1.5 bg-linear-to-r from-transparent via-red-600 to-transparent rounded-full"></div>
+</div>
+
+        
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <img src="img/me.jpg" alt="About Me" class="rounded-xl shadow-2xl w-full">
+            <div class="bg-white p-6 rounded-xl backdrop-blur-sm"> <h4 class="text-2xl font-bold mb-4 text-black">Hello & Welcome!</h4>
+                <p class="text-black mb-4">My name is <strong>Mikyla Nova T. Agan</strong>. I am a dedicated Web Developer and current BSIS student at Caraga State University,passionate about bridging the gap between complex information systems and intuitive user experiences. With a foundational background in IS, I specialize in building modern, responsive web applications using React, Vue.js, Node.js, and TypeScrip</p>
+                <p class="text-black mb-6">I am driven by a relentless curiosity for new frameworks and a commitment to turning ideas into scalable realities. My goal is to continue growing as a developer while contributing to impactful projects that solve real-world problems through innovative information systems.
+                
+                
+
+                <h5 class="font-bold mb-3 text-black    ">Interests:</h5>
+                <ul class="space-y-2 text-black">
+                    <li><i class="fas fa-heart text-red-600 mr-2"></i> Web Development</li>
+                    <li><i class="fas fa-heart text-red-600 mr-2"></i> Digital Art</li>
+                    <li><i class="fas fa-heart text-red-600 mr-2"></i> Photography</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+                <!-- ======= BLOG SECTION ============= -->
+<section id="blog" class="relative py-24 px-4 overflow-hidden">
+    
+    <video autoplay loop muted playsinline class="absolute inset-0 z-0 w-full h-full object-cover">
+        <source src="./videos/smoke.mp4" type="video/mp4">
+    </video>
+
+    <div class="absolute inset-0 bg-black/60 z-10"></div>
+
+<div class="relative z-20 max-w-6xl mx-auto"> 
+   <div class="mb-16 flex flex-col items-center text-center">
+    <h2 class="text-3xl font-bold text-white mb-2">My Projects</h2>
+    <div class="w-32 h-1.5 bg-linear-to-r from-transparent via-red-600 to-transparent rounded-full"></div>
+</div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white/90 backdrop-blur-sm rounded-xl overflow-hidden shadow-md hover:-translate-y-2 transition duration-300 flex flex-col border border-gray-100">
+                <img src="img/FMS.png" class="w-full h-48 object-cover" alt="Project 1">
+                <div class="p-6 grow">
+                    <h5 class="text-xl font-bold mb-2">File Management System</h5>
+                    <p class="text-gray-600 text-sm mb-4">Developed a web application for centralized file storing and file permission and every department, using Vue, MongoDB, Express, Node, AWS S3 Bucket</p>
+                </div>
+                <div class="p-6 pt-0 mt-auto border-t border-gray-100">
+                    <div class="text-xs text-gray-400 mb-2">Posted on Oct 15, 2024</div>
+                    <a href="#" class="text-red-600 font-bold hover:underline text-sm">Read More →</a>
+                </div>
+            </div>
+
+            <div class="bg-white/90 backdrop-blur-sm rounded-xl overflow-hidden shadow-md hover:-translate-y-2 transition duration-300 flex flex-col border border-gray-100">
+                <img src="img/project 1.jpg" class="w-full h-48 object-cover" alt="Project 2">
+                <div class="p-6 grow">
+                    <h5 class="text-xl font-bold mb-2">E-Commerce Web Application</h5>
+                    <p class="text-gray-600 text-sm mb-4">Independently developed an e-commerce web application using Vue.js, TypeScript, Pinia, and Element Plus, featuring product listings and a responsive UI.</p>
+                </div>
+                <div class="p-6 pt-0 mt-auto border-t border-gray-100">
+                    <div class="text-xs text-gray-400 mb-2">Posted on Sep 28, 2024</div>
+                    <a href="#" class="text-red-600 font-bold hover:underline text-sm">Read More →</a>
+                </div>
+            </div>
+
+            <div class="bg-white/90 backdrop-blur-sm rounded-xl overflow-hidden shadow-md hover:-translate-y-2 transition duration-300 flex flex-col border border-gray-100">
+                <img src="img/project2.png" class="w-full h-48 object-cover" alt="Project 3">
+                <div class="p-6 grow">
+                    <h5 class="text-xl font-bold mb-2">Car Rental Management System</h5>
+                    <p class="text-gray-600 text-sm mb-4">A web-based application designed to automate vehicle inventory, customer bookings, and payment processing, replacing manual operations.</p>
+                </div>
+                <div class="p-6 pt-0 mt-auto border-t border-gray-100">
+                    <div class="text-xs text-gray-400 mb-2">Posted on Dec 10, 2025</div>
+                    <a href="#" class="text-red-600 font-bold hover:underline text-sm">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!---CERTIFICATES-->
+
+
+<section id="certificates" class="relative py-24 px-4 overflow-hidden">
+
+    <video autoplay loop muted playsinline class="absolute inset-0 z-0 w-full h-full object-cover">
+        <source src="./videos/smoke.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="absolute inset-0 bg-black/40 z-10"></div>
+    <div class="relative z-20 max-w-6xl mx-auto">
+
+   <!---   <div class="absolute inset-0 bg-violet-100/70 z-10"></div>   -->
+
+    <div class="max-w-6xl mx-auto relative z-20">
+       <div class="mb-16 flex flex-col items-center text-center">
+    <h2 class="text-3xl font-bold text-white mb-2">Certifications</h2>
+    <div class="w-32 h-1.5 bg-linear-to-r from-transparent via-red-600 to-transparent rounded-full"></div>
+</div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <a href="https://www.sololearn.com/certificates/CC-LJJMXGLZ" target="_blank" class="block group">
+                <div class="bg-zinc-900/60 backdrop-blur-sm rounded-2xl overflow-hidden shadow-2xl flex flex-col border border-white hover:scale-105 hover:border-green-500/50 transition-all duration-300">
+                    <img src="img/HTML.png" class="w-full p-4 rounded-3xl object-contain bg-white/5" alt="HTML Mastery">
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold text-white mb-1 group-hover:text-green-400 transition">HTML Mastery</h5>
+                        <p class="text-green-500 text-xs font-bold tracking-widest uppercase">Click to Verify on SoloLearn</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://www.sololearn.com/certificates/CC-N8GHDK1A" target="_blank" class="block group">
+                <div class="bg-zinc-900/60 backdrop-blur-sm rounded-2xl overflow-hidden shadow-2xl flex flex-col border border-white hover:scale-105 hover:border-green-500/50 transition-all duration-300">
+                    <img src="img/CSS.jpg" class="w-full p-4 rounded-3xl object-contain bg-white/5" alt="CSS Mastery">
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold text-white mb-1 group-hover:text-green-400 transition">CSS Mastery</h5>
+                        <p class="text-green-500 text-xs font-bold tracking-widest uppercase">Click to Verify on SoloLearn</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://www.sololearn.com/certificates/CC-7IGMBEPX" target="_blank" class="block group">
+                <div class="bg-zinc-900/60 backdrop-blur-sm rounded-2xl overflow-hidden shadow-2xl flex flex-col border border-white hover:scale-105 hover:border-green-500/50 transition-all duration-300">
+                    <img src="img/JAVASCRIPT.png" class="w-full p-4 rounded-3xl object-contain bg-white/5" alt="JavaScript Mastery">
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold text-white mb-1 group-hover:text-green-400 transition">JavaScript Mastery</h5>
+                        <p class="text-green-500 text-xs font-bold tracking-widest uppercase">Click to Verify on SoloLearn</p>
+                    </div>
+                </div>
+            </a>
+
+            <a target="_blank" class="block group">
+                <div class="bg-zinc-900/60 backdrop-blur-sm rounded-2xl overflow-hidden shadow-2xl flex flex-col border border-white hover:scale-105 hover:border-green-500/50 transition-all duration-300">
+                    <img src="img/CERT4.png" class="w-full p-4 rounded-3xl object-contain bg-white/5" alt="Corporation Mastery">
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold text-white mb-1 group-hover:text-green-400 transition">Corporation Mastery</h5>
+                    </div>
+                </div>
+            </a>
+
+            <a target="_blank" class="block group">
+                <div class="bg-zinc-900/60 backdrop-blur-sm rounded-2xl overflow-hidden shadow-2xl flex flex-col border border-white hover:scale-105 hover:border-green-500/50 transition-all duration-300">
+                    <img src="img/CERT5.png" class="w-full p-4 rounded-3xl object-contain bg-white/5" alt="Capital Market Mastery">
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold text-white mb-1 group-hover:text-green-400 transition">Capital Market Mastery</h5>
+                    </div>
+                </div>
+            </a>
+
+            <a target="_blank" class="block group">
+                <div class="bg-zinc-900/60 backdrop-blur-sm rounded-2xl overflow-hidden shadow-2xl flex flex-col border border-white hover:scale-105 hover:border-green-500/50 transition-all duration-300">
+                    <img src="img/cert 6.png" class="w-full p-4 rounded-3xl object-contain bg-white/5" alt="Financial Reporting and Auditing">
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold text-white mb-1 group-hover:text-green-400 transition">Financial Reporting and Auditing</h5>
+                    </div>
+                </div>
+            </a> 
+        </div>
+    </div>
+</section>
+
+                        <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="py-24 px-4 max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
+        <form class="text-left space-y-4">
+            <div class="grid md:grid-cols-2 gap-4">
+                <input type="text" placeholder="Your Name" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-red-600 outline-none">
+                <input type="email" placeholder="Email Address" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-red-600 outline-none">
+            </div>
+            <input type="text" placeholder="Subject" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-red-600 outline-none">
+            <textarea rows="5" placeholder="Message" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-red-600 outline-none"></textarea>
+            <button class="w-full py-4 bg-red-600 text-white font-bold rounded-lg hover:bg-red-700 transition">Send Message</button>
+        </form>
+    </section>
+                            <!-- ================= FOOTER ================= -->
+    <footer class="bg-slate-900 text-white py-12 text-center">
+        <div class="flex justify-center space-x-6 mb-6">
+            <a href="#" class="text-2xl hover:text-red-600 transition"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="text-2xl hover:text-red-600 transition"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-2xl hover:text-red-600 transition"><i class="fab fa-github"></i></a>
+        </div>
+        <p class="text-gray-400">© 2026 Mikyla Nova. Built with Tailwind CSS locally.</p>
+    </footer>
+
+<div id="mouse-tail" class="fixed top-0 left-0 pointer-events-none z-999"></div>
+
+<script>
+    const container = document.getElementById('mouse-tail');
+    const dots = [];
+    const mouse = { x: 0, y: 0 };
+    const dotCount = 20; // Increase this for a longer tail
+
+    // 1. Create the dots
+    for (let i = 0; i < dotCount; i++) {
+        const dot = document.createElement('div');
+        // This makes the tail get smaller and thinner at the end
+        const size = 12 - (i * 0.5); 
+        
+        dot.className = "absolute rounded-full bg-red-600 shadow-[0_0_10px_rgba(220,38,38,0.5)]";
+        dot.style.width = `${size}px`;
+        dot.style.height = `${size}px`;
+        dot.style.opacity = 1 - (i / dotCount); // Fades out at the end
+        
+        container.appendChild(dot);
+        dots.push({ x: 0, y: 0, element: dot });
+    }
+
+    // 2. Track mouse position
+    window.addEventListener('mousemove', (e) => {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+    });
+
+    // 3. The Animation Loop (The "Smooth" part)
+    function animate() {
+        let targetX = mouse.x;
+        let targetY = mouse.y;
+
+        dots.forEach((dot, index) => {
+            // "Lerp" math: Current position + (Target - Current) * Speed
+            // 0.3 is the speed. Lower = smoother/laggier tail.
+            dot.x += (targetX - dot.x) * 0.35;
+            dot.y += (targetY - dot.y) * 0.35;
+
+            // Apply the position (offset by half the size to center it)
+            const size = parseFloat(dot.element.style.width);
+            dot.element.style.transform = `translate(${dot.x - size / 2}px, ${dot.y - size / 2}px)`;
+
+            // The NEXT dot will follow THIS dot's position
+            targetX = dot.x;
+            targetY = dot.y;
+        });
+
+        requestAnimationFrame(animate);
+    }
+
+    animate();
+</script>
+
+    
+</body>
+</html>
