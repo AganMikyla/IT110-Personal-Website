@@ -829,6 +829,19 @@
   font-weight: bold;
   font-style: normal;
 }
+.grid > div:hover {
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px 5px rgba(34, 197, 94, 0.6);
+  transform: translateY(-5px);
+  border-color: #22c55e !important;
+}
+.grid > div:hover, .grid > a:hover, .grid > section:hover {
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 25px 8px rgba(34, 197, 94, 0.5);
+  transform: translateY(-8px);
+  border-color: #22c55e !important;
+  cursor: pointer;
+}
 @property --tw-rotate-x {
   syntax: "*";
   inherits: false;
